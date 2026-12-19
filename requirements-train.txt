@@ -1,0 +1,4 @@
+# only needed to retrain the models (python train_live.py)
+torch>=2.0
+pandas>=2.0
+numpy>=1.24

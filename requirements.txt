@@ -1,0 +1,8 @@
+streamlit>=1.48
+yfinance>=0.2.40
+pandas>=2.0
+numpy>=1.24
+plotly>=5.18
+scipy>=1.10
+statsmodels>=0.14
+arch>=6.2
